@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tappy Food | Fresh Meals, Fast Delivery</title>
+    <meta
+      name="description"
+      content="Tappy Food delivers fresh, chef-crafted meals from the best local restaurants to your doorstep in minutes. Order now and taste the difference."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <!-- Google Fonts: Bowlby One (Display) + DM Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ===== Navigation Header ===== -->
+    <header class="main-header" id="header">
+      <nav class="nav-bar">
+        <a href="#home" class="brand-logo">Tappy Food</a>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#best-sellers" class="nav-link">Best Sellers</a>
+          </li>
+          <li class="nav-item">
+            <a href="#best-restaurants" class="nav-link">Restaurants</a>
+          </li>
+          <li class="nav-item">
+            <a href="#top-restaurants" class="nav-link">Top Rated</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+        <a href="#best-sellers" class="btn btn-primary nav-cta">Order Now</a>
+      </nav>
+    </header>
+
+    <!-- ===== Main Content ===== -->
+    <main class="container">
+      <!-- Hero Section -->
+      <section id="home" class="hero-section">
+        <div class="hero-content">
+          <span class="label-tag">🔥 #1 Food Delivery App</span>
+          <h1 class="hero-title">
+            Crave it.<br />
+            Tap it.<br />
+            Devour it.
+          </h1>
+          <p class="hero-text">
+            From sizzling street tacos to gourmet burgers, Tappy Food brings the
+            best local restaurants to your doorstep — hot, fresh, and fast.
+          </p>
+          <div class="hero-buttons">
+            <button type="button" class="btn btn-primary" id="hero-order-btn">
+              Order Now
+            </button>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              id="hero-offers-btn"
+            >
+              View Offers
+            </button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-value">2M+</span>
+              <span class="stat-label">Orders Delivered</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">500+</span>
+              <span class="stat-label">Restaurants</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">4.9★</span>
+              <span class="stat-label">App Rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=900&fit=crop&q=90"
+            alt="A beautifully arranged gourmet food platter with vibrant colors"
+            class="hero-img"
+          />
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section">
+        <div class="about-grid">
+          <div class="about-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=700&fit=crop&q=90"
+              alt="Elegant restaurant interior with warm ambient lighting"
+              class="about-img"
+            />
+          </div>
+          <div class="about-content">
+            <span class="label-tag">Our Story</span>
+            <h2 class="section-title">
+              We connect food lovers with the city's finest kitchens
+            </h2>
+            <p class="section-text">
+              Founded in 2021, Tappy Food was born from a simple belief — great
+              food shouldn't require a great effort. We partner with premier
+              local restaurants, hidden-gem street vendors, and culinary masters
+              to deliver high-quality, soul-satisfying meals straight to you.
+            </p>
+            <p class="section-text">
+              Our dedicated fleet works around the clock, ensuring every meal
+              arrives fresh and piping hot. Whether it's a midnight taco
+              craving or a Sunday brunch spread, Tappy Food has you covered.
+            </p>
+            <div class="about-features">
+              <div class="feature">
+                <span class="feature-icon">⚡</span>
+                <div>
+                  <strong>Lightning Fast</strong>
+                  <p>Average delivery in 25 minutes</p>
+                </div>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">🍳</span>
+                <div>
+                  <strong>Chef Crafted</strong>
+                  <p>Curated partner restaurants</p>
+                </div>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">💰</span>
+                <div>
+                  <strong>Best Prices</strong>
+                  <p>No hidden fees, ever</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Best Sellers Section -->
+      <section id="best-sellers" class="best-sellers-section">
+        <div class="section-header">
+          <span class="label-tag">Most Popular</span>
+          <h2 class="section-title">Best Sellers</h2>
+          <p class="section-subtitle">
+            Loved by thousands — these dishes fly off our partner kitchens every
+            single day.
+          </p>
+        </div>
+
+        <div class="grid-container">
+          <!-- Food Item Card 1 -->
+          <article class="card" id="food-card-1">
+            <div class="card-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&h=400&fit=crop&q=90"
+                alt="Classic Margherita Pizza with fresh basil and melted mozzarella"
+                class="card-img"
+              />
+              <span class="card-badge">Bestseller</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-category">Italian</span>
+                <span class="card-rating">★ 4.9</span>
+              </div>
+              <h3 class="card-title">Classic Margherita Pizza</h3>
+              <p class="card-desc">
+                Stone-oven flatbread with San Marzano tomato sauce, fresh
+                mozzarella, and fragrant basil leaves.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">₹399</span>
+                <button type="button" class="btn btn-card" id="add-pizza">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Food Item Card 2 -->
+          <article class="card" id="food-card-2">
+            <div class="card-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1553621042-f6e147245754?w=500&h=400&fit=crop&q=90"
+                alt="Fresh sushi roll platter arranged on a wooden board"
+                class="card-img"
+              />
+              <span class="card-badge">Chef's Pick</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-category">Japanese</span>
+                <span class="card-rating">★ 4.8</span>
+              </div>
+              <h3 class="card-title">Signature Sushi Platter</h3>
+              <p class="card-desc">
+                12-piece curated selection with premium salmon nigiri, tuna
+                sashimi, and California avocado maki.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">₹899</span>
+                <button type="button" class="btn btn-card" id="add-sushi">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Food Item Card 3 -->
+          <article class="card" id="food-card-3">
+            <div class="card-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&h=400&fit=crop&q=90"
+                alt="Fresh harvest garden salad with avocado and cherry tomatoes"
+                class="card-img"
+              />
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-category">Healthy</span>
+                <span class="card-rating">★ 4.7</span>
+              </div>
+              <h3 class="card-title">Harvest Garden Salad</h3>
+              <p class="card-desc">
+                Crispy organic romaine with avocados, cucumbers, cherry tomatoes,
+                and a light citrus-herb vinaigrette.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">₹299</span>
+                <button type="button" class="btn btn-card" id="add-salad">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Food Item Card 4 -->
+          <article class="card" id="food-card-4">
+            <div class="card-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&h=400&fit=crop&q=90"
+                alt="Rich chocolate fudge cake with glossy ganache topping"
+                class="card-img"
+              />
+              <span class="card-badge">New</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-category">Desserts</span>
+                <span class="card-rating">★ 4.9</span>
+              </div>
+              <h3 class="card-title">Chocolate Fudge Cake</h3>
+              <p class="card-desc">
+                Double-layered warm chocolate sponge with premium fudge glaze and
+                a hint of Madagascar vanilla bean.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">₹449</span>
+                <button type="button" class="btn btn-card" id="add-cake">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Best Restaurants Section -->
+      <section id="best-restaurants" class="restaurants-section">
+        <div class="section-header">
+          <span class="label-tag">Curated Partners</span>
+          <h2 class="section-title">Best Restaurants</h2>
+          <p class="section-subtitle">
+            Discover top culinary destinations offering excellent food, warm
+            service, and unforgettable experiences.
+          </p>
+        </div>
+
+        <div class="grid-container">
+          <!-- Restaurant Card 1 -->
+          <article class="card" id="restaurant-card-1">
+            <div class="card-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500&h=400&fit=crop&q=90"
+                alt="Elegant restaurant interior with warm lighting and wooden tables"
+                class="card-img"
+              />
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-category">Continental</span>
+                <span class="card-rating">★ 4.8</span>
+              </div>
+              <h3 class="card-title">The Gourmet Bistro</h3>
+              <p class="card-desc">
+                Premium wood-fired grills, exquisite craft beverages, and
+                continental classics in a relaxing ambiance.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">₹200 for two</span>
+                <button type="button" class="btn btn-card" id="view-bistro">
+                  View Menu
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Restaurant Card 2 -->
+          <article class="card" id="restaurant-card-2">
+            <div class="card-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500&h=400&fit=crop&q=90"
+                alt="Authentic sushi preparation on a clean counter"
+                class="card-img"
+              />
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-category">Japanese</span>
+                <span class="card-rating">★ 4.9</span>
+              </div>
+              <h3 class="card-title">Sakura Sushi House</h3>
+              <p class="card-desc">
+                Authentic sushi, fresh sashimi, and comforting ramen bowls made
+                daily by Japanese culinary specialists.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">₹350 for two</span>
+                <button type="button" class="btn btn-card" id="view-sakura">
+                  View Menu
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Restaurant Card 3 -->
+          <article class="card" id="restaurant-card-3">
+            <div class="card-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&h=400&fit=crop&q=90"
+                alt="Delicious Neapolitan pizza fresh from a stone oven"
+                class="card-img"
+              />
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-category">Italian</span>
+                <span class="card-rating">★ 4.7</span>
+              </div>
+              <h3 class="card-title">Bella Italia Pizza</h3>
+              <p class="card-desc">
+                Stone-oven Neapolitan pizzas topped with homemade marinara sauce
+                and imported buffalo mozzarella.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">₹250 for two</span>
+                <button type="button" class="btn btn-card" id="view-bella">
+                  View Menu
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Restaurant Card 4 -->
+          <article class="card" id="restaurant-card-4">
+            <div class="card-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&h=400&fit=crop&q=90"
+                alt="Juicy gourmet burger stacked with fresh toppings"
+                class="card-img"
+              />
+              <span class="card-badge">Trending</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-category">American</span>
+                <span class="card-rating">★ 4.8</span>
+              </div>
+              <h3 class="card-title">The Grillmaster Joint</h3>
+              <p class="card-desc">
+                Juicy locally-sourced beef burgers stacked with artisanal cheese,
+                fresh veggies, and toasted brioche buns.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">₹300 for two</span>
+                <button type="button" class="btn btn-card" id="view-grill">
+                  View Menu
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Top Rated Section -->
+      <section id="top-restaurants" class="top-rated-section">
+        <div class="section-header">
+          <span class="label-tag">Community Favorites</span>
+          <h2 class="section-title">Top Restaurants of the Month</h2>
+          <p class="section-subtitle">
+            Highest ratings, fastest delivery times, and glowing reviews — as
+            voted by the Tappy Food community.
+          </p>
+        </div>
+        <ol class="top-list">
+          <li class="top-item" id="top-item-1">
+            <div class="top-item-rank">01</div>
+            <img
+              src="https://images.unsplash.com/photo-1540914124281-342587941389?w=80&h=80&fit=crop&q=90"
+              alt="Fresh healthy salad bowl"
+              class="top-item-img"
+            />
+            <div class="top-item-info">
+              <strong class="top-item-name">Green Garden Bistro</strong>
+              <span class="top-item-cuisine"
+                >Healthy · Salads · Vegan</span
+              >
+            </div>
+            <div class="top-item-score">
+              <span class="score-stars">4.9 ★</span>
+              <span class="score-count">1,500+ ratings</span>
+            </div>
+          </li>
+          <li class="top-item" id="top-item-2">
+            <div class="top-item-rank">02</div>
+            <img
+              src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=80&h=80&fit=crop&q=90"
+              alt="Delicious tacos with fresh toppings"
+              class="top-item-img"
+            />
+            <div class="top-item-info">
+              <strong class="top-item-name">Taco Fiesta Grill</strong>
+              <span class="top-item-cuisine"
+                >Mexican · Tacos · Street Food</span
+              >
+            </div>
+            <div class="top-item-score">
+              <span class="score-stars">4.8 ★</span>
+              <span class="score-count">870+ ratings</span>
+            </div>
+          </li>
+          <li class="top-item" id="top-item-3">
+            <div class="top-item-rank">03</div>
+            <img
+              src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=80&h=80&fit=crop&q=90"
+              alt="Steaming bowl of Asian noodles"
+              class="top-item-img"
+            />
+            <div class="top-item-info">
+              <strong class="top-item-name">Wok &amp; Roll Bowls</strong>
+              <span class="top-item-cuisine"
+                >Asian · Noodles · Dim Sum</span
+              >
+            </div>
+            <div class="top-item-score">
+              <span class="score-stars">4.8 ★</span>
+              <span class="score-count">2,120+ ratings</span>
+            </div>
+          </li>
+          <li class="top-item" id="top-item-4">
+            <div class="top-item-rank">04</div>
+            <img
+              src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=80&h=80&fit=crop&q=90"
+              alt="Assorted sweet desserts and pastries"
+              class="top-item-img"
+            />
+            <div class="top-item-info">
+              <strong class="top-item-name">Sweet Treats &amp; Co.</strong>
+              <span class="top-item-cuisine"
+                >Cakes · Waffles · Desserts</span
+              >
+            </div>
+            <div class="top-item-score">
+              <span class="score-stars">4.7 ★</span>
+              <span class="score-count">650+ ratings</span>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="label-tag">Get in Touch</span>
+            <h2 class="section-title">We'd love to hear from you</h2>
+            <p class="section-text">
+              Have a question, feedback, or need help with a delivery? Drop us a
+              line and our team will get back to you within the hour.
+            </p>
+            <div class="contact-details">
+              <div class="contact-detail">
+                <span class="contact-icon">📍</span>
+                <span>123 Food Street, Bengaluru 560001</span>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-icon">📞</span>
+                <span>+91 98765 43210</span>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-icon">✉️</span>
+                <span>hello@tappyfood.com</span>
+              </div>
+            </div>
+          </div>
+          <form action="#" method="post" class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="John Doe"
+                class="form-input"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="john@example.com"
+                class="form-input"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="mobile" class="form-label">Phone Number</label>
+              <input
+                type="tel"
+                id="mobile"
+                name="mobile"
+                placeholder="+91 98765 43210"
+                pattern="[0-9]{10,15}"
+                class="form-input"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Tell us what's on your mind..."
+                class="form-input form-textarea"
+              ></textarea>
+            </div>
+            <div class="form-submit-container">
+              <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                Send Message
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3 class="footer-logo">Tappy Food</h3>
+          <p class="footer-tagline">
+            Fresh meals. Fast delivery. Happy bellies.
+          </p>
+        </div>
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-link-list">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#best-sellers" class="footer-link">Best Sellers</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Legal</h4>
+          <ul class="footer-link-list">
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Terms of Service</a></li>
+            <li><a href="#" class="footer-link">Refund Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Follow Us</h4>
+          <div class="footer-social-links">
+            <a
+              href="https://www.linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="LinkedIn"
+            >
+              <img
+                src="https://img.icons8.com/color/48/linkedin.png"
+                alt="LinkedIn"
+                class="social-icon"
+              />
+            </a>
+            <a
+              href="https://www.twitter.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="Twitter"
+            >
+              <img
+                src="https://img.icons8.com/color/48/twitter.png"
+                alt="Twitter"
+                class="social-icon"
+              />
+            </a>
+            <a
+              href="https://www.youtube.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="YouTube"
+            >
+              <img
+                src="https://img.icons8.com/color/48/youtube-play.png"
+                alt="YouTube"
+                class="social-icon"
+              />
+            </a>
+            <a
+              href="https://www.instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="Instagram"
+            >
+              <img
+                src="https://img.icons8.com/color/48/instagram-new.png"
+                alt="Instagram"
+                class="social-icon"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; 2026 Tappy Food Inc. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
